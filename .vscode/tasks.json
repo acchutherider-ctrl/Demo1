@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start hospital website",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "inAgents": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Lint website",
+      "type": "shell",
+      "command": "npm run lint",
+      "inAgents": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Type check website",
+      "type": "shell",
+      "command": "npm run typecheck",
+      "inAgents": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Test website",
+      "type": "shell",
+      "command": "npm test",
+      "inAgents": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Build production website",
+      "type": "shell",
+      "command": "npm run build",
+      "inAgents": true,
+      "problemMatcher": []
+    }
+  ]
+}

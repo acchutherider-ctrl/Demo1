@@ -1,0 +1,3 @@
+-- Intentionally does not create users or provision default credentials.
+-- Create the first verified administrator through Supabase Auth, then assign
+-- that account to the super_admin role using the documented setup procedure.
